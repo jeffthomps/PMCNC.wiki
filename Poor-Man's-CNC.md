@@ -9,4 +9,4 @@ This is the original setup
 
 ![20160313_185746](https://cloud.githubusercontent.com/assets/15140591/13901009/0fbfd892-edeb-11e5-9013-67ebdc86fa99.jpg)
 
-https://drive.google.com/file/d/1nyXXkPaZaJhdVo5SneCkBxmjjqQBLmJDiw/view?usp=sharing
+![Microprocessor](https://drive.google.com/file/d/1nyXXkPaZaJhdVo5SneCkBxmjjqQBLmJDiw/view?usp=sharing)
